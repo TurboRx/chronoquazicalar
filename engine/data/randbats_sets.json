@@ -1269,6 +1269,21 @@
         "teraTypes": [
           "Fighting"
         ]
+      },
+      {
+        "role": "Bulky Support",
+        "movepool": [
+          "Knock Off",
+          "Poison Jab",
+          "Rest",
+          "Sleep Talk"
+        ],
+        "abilities": [
+          "Poison Touch"
+        ],
+        "teraTypes": [
+          "Flying"
+        ]
       }
     ]
   },
@@ -2118,23 +2133,6 @@
         "teraTypes": [
           "Electric",
           "Fairy"
-        ]
-      },
-      {
-        "role": "Fast Support",
-        "movepool": [
-          "Alluring Voice",
-          "Calm Mind",
-          "Thunderbolt",
-          "Volt Switch"
-        ],
-        "abilities": [
-          "Volt Absorb"
-        ],
-        "teraTypes": [
-          "Electric",
-          "Fairy",
-          "Flying"
         ]
       },
       {
@@ -4061,23 +4059,6 @@
           "Electric",
           "Water"
         ]
-      },
-      {
-        "role": "Fast Support",
-        "movepool": [
-          "Calm Mind",
-          "Scald",
-          "Thunderbolt",
-          "Volt Switch"
-        ],
-        "abilities": [
-          "Pressure"
-        ],
-        "teraTypes": [
-          "Electric",
-          "Flying",
-          "Water"
-        ]
       }
     ]
   },
@@ -4771,6 +4752,7 @@
           "Close Combat",
           "Ice Punch",
           "Poison Jab",
+          "Recover",
           "Trick",
           "Zen Headbutt"
         ],
@@ -7197,6 +7179,20 @@
           "Double-Edge",
           "Knock Off",
           "Leaf Blade",
+          "Swords Dance"
+        ],
+        "abilities": [
+          "Chlorophyll"
+        ],
+        "teraTypes": [
+          "Normal"
+        ]
+      },
+      {
+        "role": "Setup Sweeper",
+        "movepool": [
+          "Knock Off",
+          "Leaf Blade",
           "Substitute",
           "Swords Dance",
           "Synthesis"
@@ -7205,8 +7201,7 @@
           "Chlorophyll"
         ],
         "teraTypes": [
-          "Dark",
-          "Normal"
+          "Dark"
         ]
       }
     ]
@@ -7631,7 +7626,7 @@
     ]
   },
   "rotommow": {
-    "level": 87,
+    "level": 86,
     "sets": [
       {
         "role": "Bulky Attacker",
@@ -7674,23 +7669,6 @@
           "Dark",
           "Electric",
           "Steel"
-        ]
-      },
-      {
-        "role": "Bulky Setup",
-        "movepool": [
-          "Draining Kiss",
-          "Encore",
-          "Nasty Plot",
-          "Psychic Noise",
-          "Psyshock",
-          "Substitute"
-        ],
-        "abilities": [
-          "Levitate"
-        ],
-        "teraTypes": [
-          "Fairy"
         ]
       }
     ]
@@ -11422,7 +11400,7 @@
     ]
   },
   "avalugg": {
-    "level": 88,
+    "level": 89,
     "sets": [
       {
         "role": "Bulky Support",
@@ -11547,6 +11525,24 @@
         "role": "Fast Attacker",
         "movepool": [
           "Focus Blast",
+          "Psychic",
+          "Psyshock",
+          "Shadow Ball",
+          "Trick"
+        ],
+        "abilities": [
+          "Magician"
+        ],
+        "teraTypes": [
+          "Fighting",
+          "Ghost",
+          "Psychic"
+        ]
+      },
+      {
+        "role": "Wallbreaker",
+        "movepool": [
+          "Focus Blast",
           "Nasty Plot",
           "Psychic",
           "Psyshock",
@@ -11560,6 +11556,24 @@
           "Fighting",
           "Ghost",
           "Psychic"
+        ]
+      },
+      {
+        "role": "AV Pivot",
+        "movepool": [
+          "Energy Ball",
+          "Focus Blast",
+          "Gunk Shot",
+          "Knock Off",
+          "Psychic",
+          "Psychic Noise",
+          "Shadow Ball"
+        ],
+        "abilities": [
+          "Magician"
+        ],
+        "teraTypes": [
+          "Fighting"
         ]
       }
     ]
@@ -11678,9 +11692,24 @@
           "Leaf Blade",
           "Roost",
           "Sucker Punch",
-          "Swords Dance",
           "Triple Arrows",
           "U-turn"
+        ],
+        "abilities": [
+          "Scrappy"
+        ],
+        "teraTypes": [
+          "Steel",
+          "Water"
+        ]
+      },
+      {
+        "role": "Bulky Setup",
+        "movepool": [
+          "Roost",
+          "Swords Dance",
+          "Trailblaze",
+          "Triple Arrows"
         ],
         "abilities": [
           "Scrappy"
@@ -12139,7 +12168,6 @@
           "Regenerator"
         ],
         "teraTypes": [
-          "Fairy",
           "Flying",
           "Grass",
           "Steel"
@@ -12148,7 +12176,7 @@
     ]
   },
   "mudsdale": {
-    "level": 83,
+    "level": 82,
     "sets": [
       {
         "role": "Bulky Attacker",
@@ -13434,7 +13462,8 @@
           "Close Combat",
           "Iron Head",
           "Knock Off",
-          "No Retreat"
+          "No Retreat",
+          "Rock Slide"
         ],
         "abilities": [
           "Defiant"
@@ -16408,7 +16437,7 @@
     ]
   },
   "ironthorns": {
-    "level": 81,
+    "level": 80,
     "sets": [
       {
         "role": "Fast Bulky Setup",
